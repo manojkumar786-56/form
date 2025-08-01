@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.2;
+  background-image: url(re);
+}
+
+header {
+  background: #222;
+  color: #ffffff;
+  padding: 50px 50px;
+}
+
+.container {
+  width: 150%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+header h1 {
+  float: left;
+}
+
+nav ul {
+  list-style: none;
+  float: right;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+    .hero {
+  background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+    
+    .hero h2 {
+  font-size: 48px;
+}
+
+section {
+  padding: 60px 0;
+}
+
+.menu-items {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+    .item {
+  background: #f4f4f4;
+  padding: 20px;
+  margin: 10px;
+  width: 30%;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+form button {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+    h3{
+        text-align: center;
+        color: rgb(246, 36, 36);
+    }
+    h1{
+        text-align: center;
+        color: rgb(46, 18, 229);
+    }
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+    </style>
+</head>
+<body>
+
+    <header>
+    <div class="container">
+      <h1>Sri kanya Restaurant Confort</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section id="home">
+    <div class="hero">
+      <h2>Welcome to Sri Kanya Restaurant</h2>
+      <p>Delicious food made with love</p>
+    </div>
+  </section>
+
+    <marquee bgcolor="yellow">Offer Avaliable💥</marquee>
+
+  <section id="about">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>We serve freshly cooked meals using the finest ingredients. Our passion is to deliver a memorable dining experience every time you visit.</p>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="container">
+      <h2>Today Our Speicals</h2>
+      <div class="menu-items">
+        <div class="item">
+          <h3>Indian</h3>
+          <p>Tandoori Chicken - 299/-</p>
+        </div>
+        <div class="item">
+          <h3>Chinese</h3>
+          <p> Noodles- 349/-</p>
+        </div>
+        <div class="item">
+          <h3>Korean</h3>
+          <p>Veg salad- 249/-</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+        <button type="Book">Book Know</button>
+      </form>
+    </div>
+  </section>
+  <h1><u>Our PATNARS</u></h1>
+  <h3>Manoj Kumar CEO</h3>
+  <h3>Anand</h3>
+
+  <footer>
+    <p>&copy; 2025 Sri kanya Restaurant. All rights reserved.</p>
+    <p>Peddapuram</p>
+  </footer>
+</body>
+</html>
